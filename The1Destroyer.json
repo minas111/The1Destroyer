@@ -1,0 +1,15 @@
+{
+  "name": "The1Destroyer",
+  "version": "1.0",
+  "authors": [
+    "Marius"
+  ],
+  "description": "This bot moves around in a crazy pattern.",
+  "homepage": "",
+  "countryCodes": [
+    "us",
+    "dk"
+  ],
+  "platform": ".Net 8.0",
+  "programmingLang": "C# 10.0"
+}
